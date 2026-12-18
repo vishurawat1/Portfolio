@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vishwajeet Rawat — Personal Developer Portfolio</title>
-<meta name="description" content="Personal developer portfolio of Vishwajeet Rawat — Full Stack Developer and Software Engineer Intern at DDPI Groups, specializing in Next.js, TypeScript, React, Node.js, cloud infrastructure, and AI integrations.">
+<meta name="description" content="Personal developer portfolio of Vishwajeet Rawat — Full Stack and Backend Software Engineer with SWE internship experience at DDPI Groups (Jul–Nov 2026) and Ambiguity Labs, building CarePulse HIMS, AI systems, and scalable Next.js + PostgreSQL platforms.">
 <link rel="canonical" href="https://www.rawwat.com/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Vishwajeet Rawat — Personal Developer Portfolio">
@@ -630,17 +630,17 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .card:nth-child(1) .card-fr{
   background:
     linear-gradient(180deg,rgba(3,6,9,.04) 36%,rgba(3,6,9,.72) 100%),
-    url('secret-pathways-assets/projects/resume-analyzer.png') center / cover no-repeat;
+    url('secret-pathways-assets/projects/carepulse-hims.png') center top / cover no-repeat;
 }
 .card:nth-child(2) .card-fr{
   background:
     linear-gradient(180deg,rgba(3,6,9,.06) 36%,rgba(3,6,9,.74) 100%),
-    url('secret-pathways-assets/projects/wedding-budget.png') center / cover no-repeat;
+    url('secret-pathways-assets/projects/resume-analyzer.png') center / cover no-repeat;
 }
 .card:nth-child(3) .card-fr{
   background:
     linear-gradient(180deg,rgba(3,6,9,.05) 36%,rgba(3,6,9,.74) 100%),
-    url('secret-pathways-assets/projects/url-shortener.png') center / cover no-repeat;
+    url('secret-pathways-assets/projects/wedding-budget.png') center / cover no-repeat;
 }
 .card-fr::after{ content:''; position:absolute; inset:0; border-radius:20px;
   background:linear-gradient(transparent 46%, rgba(4,6,9,.80)); pointer-events:none; }
@@ -718,6 +718,399 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
   font-weight:500;
   color:#ff9e99;
   letter-spacing:.04em;
+}
+
+/* ============================================================= Engineering Case Studies */
+.case-studies-block{
+  margin-top:clamp(54px,7.5vh,96px);
+  position:relative;
+  z-index:2;
+}
+.cs-header{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:clamp(24px,3.2vw,36px);
+}
+.cs-heading{
+  font-family:var(--font-heading);
+  font-size:clamp(22px,2.4vw,34px);
+  font-weight:400;
+  font-style:normal;
+  letter-spacing:-0.018em;
+  color:var(--bone);
+  margin:6px 0 6px;
+}
+.cs-sub{
+  font-size:13.5px;
+  line-height:1.6;
+  color:var(--bone-dim);
+  max-width:62ch;
+  margin:0;
+}
+.cs-list{
+  display:flex;
+  flex-direction:column;
+  gap:clamp(22px,3vw,34px);
+}
+.cs-card{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,1.35fr);
+  gap:clamp(22px,2.8vw,40px);
+  padding:clamp(20px,2.6vw,32px);
+  border-radius:18px;
+  background:linear-gradient(145deg, rgba(11,15,21,.90), rgba(5,8,12,.95));
+  border:1px solid rgba(223,231,224,.12);
+  box-shadow:0 22px 50px -18px rgba(0,0,0,.72);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  position:relative;
+  overflow:hidden;
+  transition:border-color .28s var(--ease), transform .28s var(--ease);
+}
+.cs-card:hover{
+  border-color:rgba(224,35,28,.38);
+}
+.cs-media-col{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.cs-shot-frame{
+  position:relative;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(223,231,224,.14);
+  background:#070a0f;
+  aspect-ratio:16/10;
+}
+.cs-shot-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+  display:block;
+}
+.cs-shot-switcher{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.cs-shot-tab{
+  padding:5px 11px;
+  border-radius:999px;
+  font-size:10.5px;
+  font-weight:500;
+  letter-spacing:.05em;
+  color:var(--bone-dim);
+  background:rgba(223,231,224,.06);
+  border:1px solid rgba(223,231,224,.12);
+  cursor:pointer;
+  transition:all .2s ease;
+  white-space:nowrap;
+}
+.cs-shot-tab:hover{
+  color:#fff;
+  border-color:rgba(223,231,224,.3);
+}
+.cs-shot-tab.is-active{
+  background:rgba(224,35,28,.18);
+  border-color:var(--vermilion);
+  color:#fff;
+}
+.cs-meta-strip{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.cs-stack-chip{
+  font-size:10.5px;
+  padding:4px 10px;
+  border-radius:6px;
+  background:rgba(223,231,224,.05);
+  border:1px solid rgba(223,231,224,.11);
+  color:var(--bone-dim);
+  white-space:nowrap;
+}
+.cs-body{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.cs-title-row{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.cs-eyebrow{
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--vermilion);
+  display:block;
+  margin-bottom:4px;
+}
+.cs-title{
+  font-family:var(--font-heading);
+  font-size:clamp(20px,1.8vw,26px);
+  font-weight:500;
+  font-style:normal;
+  color:var(--bone);
+  margin:0;
+  line-height:1.18;
+}
+.cs-actions{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  flex-wrap:wrap;
+}
+.cs-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:7px 14px;
+  border-radius:8px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  text-decoration:none;
+  transition:all .22s ease;
+}
+.cs-btn-live{
+  background:var(--vermilion);
+  border:1px solid var(--vermilion);
+  color:#fff;
+  box-shadow:0 4px 14px rgba(224,35,28,.35);
+}
+.cs-btn-live:hover{
+  background:#c81f18;
+  transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(224,35,28,.52);
+}
+.cs-btn-repo{
+  background:rgba(223,231,224,.06);
+  border:1px solid rgba(223,231,224,.18);
+  color:var(--bone);
+}
+.cs-btn-repo:hover{
+  background:rgba(223,231,224,.12);
+  border-color:rgba(223,231,224,.4);
+  color:#fff;
+  transform:translateY(-1px);
+}
+.cs-pillars{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+.cs-pillar{
+  padding:12px 14px;
+  border-radius:10px;
+  background:rgba(255,255,255,.025);
+  border:1px solid rgba(223,231,224,.08);
+}
+.cs-pillar h4{
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:#ff9a3c;
+  margin:0 0 5px 0;
+  font-style:normal;
+}
+.cs-pillar p{
+  font-size:12.2px;
+  line-height:1.55;
+  color:#cbd5d0;
+  margin:0;
+}
+
+/* ============================================================= Dedicated Experience Timeline */
+.exp-timeline-sec{
+  position:relative;
+  padding:clamp(72px,10vh,120px) var(--pad) clamp(56px,8vh,88px);
+  z-index:5;
+}
+.exp-header-row{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:clamp(28px,4vw,44px);
+}
+.exp-heading{
+  font-family:var(--font-heading);
+  font-size:clamp(26px,3vw,42px);
+  font-weight:400;
+  font-style:normal;
+  letter-spacing:-0.02em;
+  color:var(--bone);
+  margin:6px 0 8px;
+  line-height:1.1;
+}
+.exp-lead{
+  font-size:14px;
+  line-height:1.6;
+  color:var(--bone-dim);
+  max-width:60ch;
+  margin:0;
+}
+.exp-map-jump{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:9px 16px;
+  border-radius:999px;
+  background:rgba(223,231,224,.06);
+  border:1px solid rgba(223,231,224,.16);
+  color:var(--bone);
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  transition:all .22s ease;
+}
+.exp-map-jump:hover{
+  border-color:var(--vermilion);
+  background:rgba(224,35,28,.14);
+  color:#fff;
+  transform:translateY(-1px);
+}
+.exp-rail{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  padding-left:28px;
+}
+.exp-rail::before{
+  content:'';
+  position:absolute;
+  left:8px;
+  top:10px;
+  bottom:10px;
+  width:2px;
+  background:linear-gradient(180deg, var(--vermilion), rgba(212,175,55,.45) 60%, rgba(223,231,224,.12));
+}
+.exp-item{
+  position:relative;
+}
+.exp-dot{
+  position:absolute;
+  left:-26px;
+  top:22px;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  background:var(--ink);
+  border:2.5px solid var(--vermilion);
+  box-shadow:0 0 12px rgba(224,35,28,.55);
+}
+.exp-dot.is-edu{
+  border-color:#d4af37;
+  box-shadow:0 0 10px rgba(212,175,55,.4);
+}
+.exp-card{
+  padding:clamp(18px,2.4vw,28px);
+  border-radius:16px;
+  background:linear-gradient(145deg, rgba(12,17,24,.88), rgba(6,9,14,.94));
+  border:1px solid rgba(223,231,224,.11);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  transition:border-color .25s ease;
+}
+.exp-card:hover{
+  border-color:rgba(224,35,28,.35);
+}
+.exp-card-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-bottom:10px;
+}
+.exp-role{
+  font-family:var(--font-heading);
+  font-size:clamp(17px,1.5vw,21px);
+  font-weight:500;
+  font-style:normal;
+  color:var(--bone);
+  margin:0 0 4px 0;
+}
+.exp-org{
+  font-size:13px;
+  color:#cbd5e1;
+  font-weight:400;
+}
+.exp-date-badge{
+  padding:5px 12px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.05em;
+  background:rgba(224,35,28,.12);
+  border:1px solid rgba(224,35,28,.32);
+  color:#fca5a5;
+  white-space:nowrap;
+}
+.exp-date-badge.is-edu{
+  background:rgba(212,175,55,.12);
+  border-color:rgba(212,175,55,.32);
+  color:#fde68a;
+}
+.exp-bullets{
+  list-style:none;
+  padding:0;
+  margin:10px 0 14px 0;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.exp-bullets li{
+  font-size:13px;
+  line-height:1.58;
+  color:#c4cec8;
+  padding-left:16px;
+  position:relative;
+}
+.exp-bullets li::before{
+  content:'▹';
+  position:absolute;
+  left:0;
+  color:var(--vermilion);
+}
+.exp-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.exp-tag{
+  font-size:10.5px;
+  padding:3px 9px;
+  border-radius:5px;
+  background:rgba(223,231,224,.05);
+  border:1px solid rgba(223,231,224,.10);
+  color:var(--bone-dim);
+}
+@media (max-width:980px){
+  .cs-card{ grid-template-columns:1fr; }
+}
+@media (max-width:640px){
+  .cs-pillars{ grid-template-columns:1fr; }
+  .exp-rail{ padding-left:20px; }
+  .exp-dot{ left:-18px; }
 }
 
 /* ------------------------------------------------- the lights in the stills
@@ -2819,6 +3212,70 @@ body.light-theme .card-hover-info p {
   color: #475569;
 }
 
+/* Light Theme - Case Studies & Dedicated Experience Timeline */
+body.light-theme .cs-heading,
+body.light-theme .cs-title,
+body.light-theme .exp-heading,
+body.light-theme .exp-role {
+  color: #0f172a !important;
+}
+body.light-theme .cs-sub,
+body.light-theme .exp-lead,
+body.light-theme .exp-org {
+  color: #475569 !important;
+}
+body.light-theme .cs-card,
+body.light-theme .exp-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.92), rgba(244,247,250,0.96)) !important;
+  border: 1px solid rgba(15,23,42,0.12) !important;
+  box-shadow: 0 14px 36px -12px rgba(15,23,42,0.08) !important;
+}
+body.light-theme .cs-card:hover,
+body.light-theme .exp-card:hover {
+  border-color: rgba(220,38,38,0.40) !important;
+}
+body.light-theme .cs-shot-frame {
+  border-color: rgba(15,23,42,0.14);
+}
+body.light-theme .cs-shot-tab,
+body.light-theme .cs-stack-chip,
+body.light-theme .cs-btn-repo,
+body.light-theme .exp-tag,
+body.light-theme .exp-map-jump {
+  background: rgba(15,23,42,0.05) !important;
+  border-color: rgba(15,23,42,0.14) !important;
+  color: #1e293b !important;
+}
+body.light-theme .cs-shot-tab.is-active {
+  background: #dc2626 !important;
+  border-color: #b91c1c !important;
+  color: #ffffff !important;
+}
+body.light-theme .cs-pillar {
+  background: rgba(15,23,42,0.03) !important;
+  border-color: rgba(15,23,42,0.08) !important;
+}
+body.light-theme .cs-pillar h4 {
+  color: #b91c1c !important;
+}
+body.light-theme .cs-pillar p,
+body.light-theme .exp-bullets li {
+  color: #334155 !important;
+}
+body.light-theme .exp-dot {
+  background: #ffffff;
+}
+body.light-theme .exp-date-badge {
+  background: rgba(220,38,38,0.10);
+  border-color: rgba(220,38,38,0.28);
+  color: #b91c1c;
+}
+body.light-theme .exp-date-badge.is-edu {
+  background: rgba(180,140,60,0.14);
+  border-color: rgba(180,140,60,0.34);
+  color: #854d0e;
+}
+
 /* Light Theme - Skills Section */
 body.light-theme .h-skills {
   color: #0f172a !important;
@@ -3576,7 +4033,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
   <nav class="nav-links" id="navlinks">
     <a class="nav-link" href="#pathways" data-cursor><span>Projects</span><span class="alt">実績</span></a>
     <a class="nav-link" href="#gate" data-cursor><span>Skills</span><span class="alt">技術</span></a>
-    <a class="nav-link" href="#lessons" data-cursor><span>My Journey</span><span class="alt">軌跡</span></a>
+    <a class="nav-link" href="#experience" data-cursor><span>Experience</span><span class="alt">経歴</span></a>
     <a class="nav-link" href="#eternity" data-cursor><span>Certificates</span><span class="alt">証書</span></a>
     <a class="nav-link" href="#contact" data-cursor><span>Contact</span><span class="alt">交信</span></a>
   </nav>
@@ -3597,21 +4054,21 @@ body.light-theme .theme-toggle .t-dark { display: none; }
   <div class="hero-top" style="max-width: min(640px, 58vw);">
     <div class="eyebrow" data-rv="up" style="margin-bottom: 12px;">
       <i class="dot"></i>
-      <span>Personal Developer Portfolio</span>
+      <span>Full Stack &amp; Backend Software Engineer · Portfolio</span>
     </div>
     <h1 class="display h-hero">
       <span class="mask-line"><span>Vishwajeet</span></span>
       <span class="mask-line"><span>Rawat.</span></span>
     </h1>
-    <p class="hero-sub body" data-rv="up" style="max-width: 520px; font-size: 14.5px; line-height: 1.65; color: #d6ded8; text-shadow: 0 1px 18px rgba(0,0,0,0.85);">
-      I am a Full Stack Developer specializing in scalable backend systems, secure data layers, and highly responsive user interfaces. My expertise bridges high-performance cloud hosting with intelligent LLM integrations to deliver end-to-end applications.
+    <p class="hero-sub body" data-rv="up" style="max-width: 540px; font-size: 14.5px; line-height: 1.65; color: #d6ded8; text-shadow: 0 1px 18px rgba(0,0,0,0.85);">
+      Full Stack Software Developer specializing in transactional backend architecture, PostgreSQL &amp; MongoDB query optimization, RBAC authentication, and production Next.js applications deployed across AWS EC2/VPC and Vercel.
     </p>
 
     <div class="hero-role-badge" data-rv="up" style="display: inline-flex; align-items: center; gap: 9px; margin-top: 16px; padding: 7px 15px; background: rgba(7, 10, 15, 0.85); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 7px; font-size: 11.5px; color: #ffffff; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 4px 16px rgba(0,0,0,0.45);">
-      <span style="display: inline-block; width: 6.5px; height: 6.5px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 10px #22c55e;"></span>
-      <span style="font-weight: 600; letter-spacing: 0.04em; color: #ffffff;">Full Stack Engineer Intern</span>
+      <span style="display: inline-block; width: 6.5px; height: 6.5px; border-radius: 50%; background: #ff9a3c; box-shadow: 0 0 10px #ff9a3c;"></span>
+      <span style="font-weight: 600; letter-spacing: 0.04em; color: #ffffff;">Software Engineer Intern</span>
       <span style="color: rgba(255,255,255,0.45);">•</span>
-      <span style="color: #cbd5e1; font-weight: 450;">Currently at DDPI Groups</span>
+      <span style="color: #cbd5e1; font-weight: 450;">DDPI Groups (Jul 2026 – Nov 2026) · 2× SWE Intern</span>
     </div>
 
     <div class="hero-links" data-rv="up" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;">
@@ -3674,53 +4131,210 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <p class="projects-lead" data-rv="up">Production-grade web platforms, scalable backend systems, and AI-powered applications built with modern engineering practices.</p>
   </div>
   <div class="cards" id="cards">
-    <!-- Project 1 (Big, Left): AI Resume Analyzer -->
-    <article class="card" data-rv="up" data-view="0" data-cursor data-href="https://vr-resume-analysis.vercel.app/">
+    <!-- Project 1 (Big, Left): CarePulse HIMS -->
+    <article class="card" data-rv="up" data-view="0" data-cursor data-href="https://carepulse-hims.vercel.app/">
       <div class="card-fr" data-frame>
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow" style="--gx:80.2%; --gy:23.9%; --gr:22%; --gt:6.1s; --gt2:9.7s; --gc1:rgba(255,142,108,.50); --gc2:rgba(212,56,38,.24)"></i>
-        <div class="card-lab"><b>AI Resume Analyzer</b><span class="jp">職歴書解析</span></div>
+        <div class="card-lab"><b>CarePulse HIMS</b><span class="jp">医療基幹機構</span></div>
         <div class="card-hover-info">
-          <div class="ch-badge">AI Engineering · Jan 2025</div>
-          <div class="ch-stack">Next.js · TypeScript · Gemini · Groq · Zod</div>
-          <div class="ch-desc">95% parsing accuracy across 100+ resumes with multi-model fallback.</div>
-          <span class="ch-link">Live Site ↗</span>
+          <div class="ch-badge">Backend &amp; Systems · Flagship MVP</div>
+          <div class="ch-stack">Next.js 16 · TypeScript · PostgreSQL · Prisma · JWT RBAC</div>
+          <div class="ch-desc">8-step hospital operations engine with atomic IPD bed locking, slot uniqueness, itemized billing &amp; discharge audit governance.</div>
+          <span class="ch-link">Live Demo ↗</span>
         </div>
       </div>
-      <div class="card-meta"><span>AI ATS Platform</span><span>01 / 03</span></div>
+      <div class="card-meta"><span>Hospital Information System</span><span>01 / 03</span></div>
     </article>
 
-    <!-- Project 2 (Top Short, Right): Wedding Budget Platform -->
-    <article class="card" data-rv="up" data-view="1" data-cursor data-href="https://vr-budget-calculator.vercel.app/">
+    <!-- Project 2 (Top Short, Right): AI Resume Analyzer -->
+    <article class="card" data-rv="up" data-view="1" data-cursor data-href="https://vr-resume-analysis.vercel.app/">
       <div class="card-fr" data-frame>
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow glow--flame" style="--gx:70.5%; --gy:47.2%; --gr:14%; --gt:3.7s; --gt2:5.3s; --gc1:rgba(255,198,124,.62); --gc2:rgba(226,118,40,.30)"></i>
-        <div class="card-lab"><b>Wedding Budget</b><span class="jp">婚礼予算</span></div>
+        <div class="card-lab"><b>AI Resume Analyzer</b><span class="jp">職歴書解析</span></div>
         <div class="card-hover-info">
-          <div class="ch-badge">Full Stack SWE · Feb 2025</div>
-          <div class="ch-stack">React · Node · Express · MongoDB · Clerk</div>
-          <div class="ch-desc">Deterministic pricing engine for 15+ configs with real-time computation.</div>
-          <span class="ch-link">Live Site ↗</span>
+          <div class="ch-badge">AI Engineering · Jan 2025</div>
+          <div class="ch-stack">Next.js · TypeScript · Firestore · Groq · Gemini · Zod</div>
+          <div class="ch-desc">95% parsing accuracy across 100+ resumes with SHA-256 prompt caching and multi-model fallback.</div>
+          <span class="ch-link">Live Demo ↗</span>
         </div>
       </div>
-      <div class="card-meta"><span>Pricing & Budget Engine</span><span>02 / 03</span></div>
+      <div class="card-meta"><span>Multi-Model ATS Platform</span><span>02 / 03</span></div>
     </article>
 
-    <!-- Project 3 (Bottom Short, Right): Modern URL Shortener -->
-    <article class="card" data-rv="up" data-view="2" data-cursor data-href="https://github.com/vishurawat1">
+    <!-- Project 3 (Bottom Short, Right): Wedding Budget Platform -->
+    <article class="card" data-rv="up" data-view="2" data-cursor data-href="https://vr-budget-calculator.vercel.app/">
       <div class="card-fr" data-frame>
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow" style="--gx:48.0%; --gy:16.8%; --gr:20%; --gt:7.3s; --gt2:11.2s; --gc1:rgba(255,138,104,.52); --gc2:rgba(208,54,36,.24)"></i>
-        <div class="card-lab"><b>URL Shortener</b><span class="jp">短縮機構</span></div>
+        <div class="card-lab"><b>KS Farms Banquet OS</b><span class="jp">婚礼予算機構</span></div>
         <div class="card-hover-info">
-          <div class="ch-badge">Microservices · Mar 2025</div>
-          <div class="ch-stack">React · Node · Express · MongoDB · Recharts</div>
-          <div class="ch-desc">Microservice URL shortener with NanoID redirection & QR generator.</div>
-          <span class="ch-link">View Source ↗</span>
+          <div class="ch-badge">Full Stack SWE · Feb 2025</div>
+          <div class="ch-stack">React · Node · Express · MongoDB · Clerk</div>
+          <div class="ch-desc">Deterministic per-plate &amp; feast pricing engine for 15+ configs with Clerk-protected Express APIs.</div>
+          <span class="ch-link">Live Demo ↗</span>
         </div>
       </div>
-      <div class="card-meta"><span>NanoID Redirection & Analytics</span><span>03 / 03</span></div>
+      <div class="card-meta"><span>Pricing &amp; Banquet Engine</span><span>03 / 03</span></div>
     </article>
+  </div>
+
+  <!-- Dedicated Engineering Case Studies & Live Previews -->
+  <div class="case-studies-block" id="case-studies" data-rv="up">
+    <div class="cs-header">
+      <div>
+        <span class="eyebrow" style="color:var(--vermilion); display:block; margin-bottom:4px;">Architecture &amp; System Design · 設計記録</span>
+        <h3 class="cs-heading">Engineering Case Studies</h3>
+        <p class="cs-sub">Real application screenshots, live deployments, and the architectural trade-offs behind each system.</p>
+      </div>
+    </div>
+
+    <div class="cs-list">
+      <!-- Case Study 01: CarePulse HIMS -->
+      <article class="cs-card" id="cs-carepulse">
+        <div class="cs-media-col">
+          <div class="cs-shot-frame">
+            <img id="carepulse-preview-img" src="/projects/carepulse-dashboard.png" alt="CarePulse HIMS Clinical Operations Dashboard screenshot" loading="lazy" decoding="async">
+          </div>
+          <div class="cs-shot-switcher" id="carepulse-shot-switcher" role="tablist" aria-label="CarePulse HIMS Screenshots">
+            <button type="button" class="cs-shot-tab is-active" data-shot="/projects/carepulse-dashboard.png" data-alt="CarePulse HIMS Clinical Operations Dashboard screenshot" data-cursor>Clinical Dashboard</button>
+            <button type="button" class="cs-shot-tab" data-shot="/projects/carepulse-ipd-bedlock.png" data-alt="CarePulse HIMS Atomic IPD Admission and Bed Allocation screenshot" data-cursor>Atomic IPD Bed Lock</button>
+          </div>
+          <div class="cs-meta-strip">
+            <span class="cs-stack-chip">Next.js 16 (App Router)</span>
+            <span class="cs-stack-chip">TypeScript (Strict)</span>
+            <span class="cs-stack-chip">PostgreSQL (Neon)</span>
+            <span class="cs-stack-chip">Prisma ORM</span>
+            <span class="cs-stack-chip">JWT (jose) + RBAC</span>
+            <span class="cs-stack-chip">Zod</span>
+          </div>
+        </div>
+        <div class="cs-body">
+          <div class="cs-title-row">
+            <div>
+              <span class="cs-eyebrow">Case Study 01 · Flagship Backend Engineering</span>
+              <h4 class="cs-title">CarePulse HIMS — Hospital Information Management System</h4>
+            </div>
+            <div class="cs-actions">
+              <a href="https://carepulse-hims.vercel.app/" target="_blank" rel="noopener noreferrer" class="cs-btn cs-btn-live" data-cursor>Live Demo ↗</a>
+              <a href="https://github.com/vishurawat1/carepulse-hims" target="_blank" rel="noopener noreferrer" class="cs-btn cs-btn-repo" data-cursor>GitHub Repo ↗</a>
+            </div>
+          </div>
+          <div class="cs-pillars">
+            <div class="cs-pillar">
+              <h4>Problem Solved</h4>
+              <p>Hospital OPD/IPD operations frequently break under concurrent requests: double-booked doctor slots, race-condition bed double-allocation, and patients discharged while invoices remain unsettled without an audit trail.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>System Architecture</h4>
+              <p>Built an 8-step stateful clinical workflow covering sequential UHID registration (<code>HIMS-2026-NNNN</code>), OPD consultations, IPD bed lifecycle, server-calculated itemized billing, and 4-role RBAC (<code>ADMIN</code>, <code>RECEPTION</code>, <code>DOCTOR</code>, <code>BILLING</code>) via HTTP-only JWT middleware.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>Engineering Decisions</h4>
+              <p>Used a nullable <code>activeSlotKey</code> unique DB column (<code>null</code> on <code>CANCELLED</code>) to enforce slot uniqueness with <code>HTTP 409</code> while keeping cancelled slots rebookable. Wrapped bed locking, invoice totals, and discharge release inside <code>prisma.$transaction</code> with hard balance checks + mandatory Admin Override <code>AuditLog</code>.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>What I Learned</h4>
+              <p>Enforcing concurrency invariants directly at the PostgreSQL constraint and Prisma transaction boundary eliminates race conditions that application-level <code>if</code> checks alone miss under parallel traffic.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 02: AI Resume Analyzer -->
+      <article class="cs-card" id="cs-resume">
+        <div class="cs-media-col">
+          <div class="cs-shot-frame">
+            <img src="/projects/resume-analyzer.png" alt="AI Resume Analyzer ATS Performance Report screenshot" loading="lazy" decoding="async">
+          </div>
+          <div class="cs-meta-strip">
+            <span class="cs-stack-chip">Next.js</span>
+            <span class="cs-stack-chip">TypeScript</span>
+            <span class="cs-stack-chip">Firebase Firestore</span>
+            <span class="cs-stack-chip">Groq (Llama 3)</span>
+            <span class="cs-stack-chip">Gemini API</span>
+            <span class="cs-stack-chip">Zod</span>
+            <span class="cs-stack-chip">@react-pdf/renderer</span>
+          </div>
+        </div>
+        <div class="cs-body">
+          <div class="cs-title-row">
+            <div>
+              <span class="cs-eyebrow">Case Study 02 · Resilient AI Pipeline</span>
+              <h4 class="cs-title">AI Resume Analyzer — Multi-Model ATS &amp; PDF Engine</h4>
+            </div>
+            <div class="cs-actions">
+              <a href="https://vr-resume-analysis.vercel.app/" target="_blank" rel="noopener noreferrer" class="cs-btn cs-btn-live" data-cursor>Live Demo ↗</a>
+              <a href="https://github.com/vishurawat1/resume-analysis" target="_blank" rel="noopener noreferrer" class="cs-btn cs-btn-repo" data-cursor>GitHub Repo ↗</a>
+            </div>
+          </div>
+          <div class="cs-pillars">
+            <div class="cs-pillar">
+              <h4>Problem Solved</h4>
+              <p>Candidates fail automated ATS filters without section-level diagnostics, while raw LLM wrappers suffer from high latency, schema drift, and single-provider rate-limit failures.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>System Architecture</h4>
+              <p>Designed <code>aiService.ts</code> with SHA-256 prompt hashing backed by Firestore response caching, low-latency Groq Llama-3 primary inference, automated fallback to Gemini, and a <code>/api/build-resume</code> pipeline generating single-column ATS PDFs via <code>@react-pdf/renderer</code>.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>Engineering Decisions</h4>
+              <p>Enforced server-side API key isolation, 5MB upload &amp; 20,000-character bounds, sliding-window rate limiting, and strict Zod output schemas (<code>ResumeData</code>) so malformed model JSON never reaches the PDF builder.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>What I Learned</h4>
+              <p>Combining content-hash caching, deterministic schema validation, and multi-provider fallback turns unpredictable LLM calls into a dependable production service (95% parsing accuracy across 100+ test resumes).</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 03: Wedding Budget Platform / KS Farms Banquet OS -->
+      <article class="cs-card" id="cs-budget">
+        <div class="cs-media-col">
+          <div class="cs-shot-frame">
+            <img src="/projects/wedding-budget.png" alt="KS Farms Banquet OS Wedding Budget Estimation Platform screenshot" loading="lazy" decoding="async">
+          </div>
+          <div class="cs-meta-strip">
+            <span class="cs-stack-chip">React.js</span>
+            <span class="cs-stack-chip">Node.js</span>
+            <span class="cs-stack-chip">Express.js</span>
+            <span class="cs-stack-chip">MongoDB</span>
+            <span class="cs-stack-chip">Clerk Auth</span>
+          </div>
+        </div>
+        <div class="cs-body">
+          <div class="cs-title-row">
+            <div>
+              <span class="cs-eyebrow">Case Study 03 · Deterministic Pricing Engine</span>
+              <h4 class="cs-title">KS Farms Banquet OS — Wedding Budget Platform</h4>
+            </div>
+            <div class="cs-actions">
+              <a href="https://vr-budget-calculator.vercel.app/" target="_blank" rel="noopener noreferrer" class="cs-btn cs-btn-live" data-cursor>Live Demo ↗</a>
+            </div>
+          </div>
+          <div class="cs-pillars">
+            <div class="cs-pillar">
+              <h4>Problem Solved</h4>
+              <p>Multi-day wedding and catering proposals relied on error-prone spreadsheets, creating inconsistent per-plate margin estimates and duplicated frontend pricing logic.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>System Architecture</h4>
+              <p>Built a React SPA paired with Express.js REST APIs protected by Clerk authentication and persisted in MongoDB, centered around a real-time per-plate and multi-event estimation engine across 15+ customizable packages.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>Engineering Decisions</h4>
+              <p>Extracted shared calculation state and form UI into reusable component modules and custom React hooks, cutting UI code redundancy by 30% while keeping multi-tier cost math pure and deterministic.</p>
+            </div>
+            <div class="cs-pillar">
+              <h4>What I Learned</h4>
+              <p>Decoupling pure domain calculation hooks from presentation components dramatically reduces bugs and speeds up iteration in configuration-heavy business applications.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -4415,6 +5029,131 @@ body.light-theme .theme-toggle .t-dark { display: none; }
 </section>
 
 <!-- ============================================================ chapter III: My Journey (Ancient Treasure Map) -->
+<!-- ============================================================ chapter III-A: Dedicated Experience & Education Timeline -->
+<section class="sec exp-timeline-sec" id="experience">
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>03</b> — Experience &amp; Education</span><span class="rule"></span><span class="k jp">職務経歴・学歴</span>
+  </div>
+
+  <div class="exp-header-row" data-rv="up">
+    <div>
+      <span class="eyebrow" style="color:var(--vermilion); display:block; margin-bottom:4px;">Employment, Leadership &amp; Academics</span>
+      <h2 class="display exp-heading">Experience Timeline</h2>
+      <p class="exp-lead">Hands-on full-stack production engineering, containerized AI workflow automation, and leading a 10-member technical squad at VIT Bhopal.</p>
+    </div>
+    <a href="#lessons" class="exp-map-jump" data-cursor>
+      <span>Explore Interactive Route Map</span>
+      <span>↓</span>
+    </a>
+  </div>
+
+  <div class="exp-rail" data-rv="up">
+    <!-- 1. DDPI Groups -->
+    <article class="exp-item">
+      <span class="exp-dot" aria-hidden="true"></span>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <div>
+            <h3 class="exp-role">Software Engineer Intern</h3>
+            <div class="exp-org">Doddapaneni Group (DDPI Groups) · Bangalore Rural, Karnataka, India (Remote)</div>
+          </div>
+          <span class="exp-date-badge">Jul 2026 – Nov 2026</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Engineered a full-stack web platform using Next.js, React.js, Node.js, Express.js, and MongoDB (MERN stack), increasing user engagement metrics by 25% through optimized application workflows.</li>
+          <li>Reduced data endpoint latency by 15% by implementing compound indexing strategies and optimizing MongoDB aggregation pipelines for high-traffic queries.</li>
+          <li>Managed production multi-tier infrastructure deployments using Vercel and containerized AWS EC2/VPC environments, maintaining reliable CI/CD pipelines across development and production stages.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Next.js</span>
+          <span class="exp-tag">React.js</span>
+          <span class="exp-tag">Node.js &amp; Express</span>
+          <span class="exp-tag">MongoDB Indexing</span>
+          <span class="exp-tag">AWS EC2 / VPC</span>
+          <span class="exp-tag">Vercel CI/CD</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2. Ambiguity Labs -->
+    <article class="exp-item">
+      <span class="exp-dot" aria-hidden="true"></span>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <div>
+            <h3 class="exp-role">Software Engineer Intern</h3>
+            <div class="exp-org">Ambiguity Labs · Hyderabad, Telangana, India (Remote)</div>
+          </div>
+          <span class="exp-date-badge">Jun 2026 – Jul 2026</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Contributed to training data workflows for web development and cryptocurrency-focused use cases using the Snorkel AI platform for programmatic data labeling.</li>
+          <li>Wrote and executed automated test suites within Docker containers to validate application and model behavior in a consistent, reproducible environment.</li>
+          <li>Collaborated with the engineering team to support model training pipelines and containerized verification across data-centric AI/ML workflows.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Snorkel AI</span>
+          <span class="exp-tag">Docker</span>
+          <span class="exp-tag">Python</span>
+          <span class="exp-tag">Automated Testing</span>
+          <span class="exp-tag">AI Data Pipelines</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3. Health-O-Tech Technical Lead -->
+    <article class="exp-item">
+      <span class="exp-dot" aria-hidden="true"></span>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <div>
+            <h3 class="exp-role">Technical Lead (formerly Technical Co-Lead)</h3>
+            <div class="exp-org">Health-O-Tech Club · VIT Bhopal University</div>
+          </div>
+          <span class="exp-date-badge">Sep 2025 – Sep 2026</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Promoted to Technical Lead to manage a 10-member engineering team architecting an event management and registration platform serving 500+ active users with 99.9% uptime during peak registration loads.</li>
+          <li>Reviewed and optimized 30+ pull requests, enforcing structured code reviews, reusable custom React hooks, and frontend performance standards across the team.</li>
+          <li>Previously served as Core Technical Member (2023 – 2024), building modular React.js + Tailwind CSS UI libraries and mentoring 50+ students in frontend workshops.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Team Leadership (10 Devs)</span>
+          <span class="exp-tag">Code Reviews (30+ PRs)</span>
+          <span class="exp-tag">React.js</span>
+          <span class="exp-tag">Tailwind CSS</span>
+          <span class="exp-tag">Git Workflows</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4. Education -->
+    <article class="exp-item">
+      <span class="exp-dot is-edu" aria-hidden="true"></span>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <div>
+            <h3 class="exp-role">B.Tech in Computer Science and Engineering</h3>
+            <div class="exp-org">VIT Bhopal University · CGPA: 7.9 / 10.0</div>
+          </div>
+          <span class="exp-date-badge is-edu">Aug 2023 – Jun 2027</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Core coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks, and Cloud Architecture.</li>
+          <li>Solved 150+ DSA problems on LeetCode &amp; competitive platforms; Finalist at HackIndore 2025 building a municipality management platform for large-scale geographic datasets.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">DSA</span>
+          <span class="exp-tag">DBMS</span>
+          <span class="exp-tag">Operating Systems</span>
+          <span class="exp-tag">Computer Networks</span>
+          <span class="exp-tag">C++ · Java · Python</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
 <section class="sec sec--journey-pinned" id="lessons" data-cam="3">
   <!-- Pinned Sticky Viewport Stage -->
   <div class="journey-pinned-stage" id="journey-pinned-stage">
@@ -4630,12 +5369,12 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           </div>
           <div class="wp-at-rest">
             <span class="wp-pos">Technical Lead</span>
-            <span class="wp-time">2024 – Present</span>
+            <span class="wp-time">Sep 2025 – Sep 2026</span>
           </div>
           <div class="wp-dossier wp-dossier--above">
             <div class="dossier-top">
-              <h3 class="dossier-role">Technical Lead</h3>
-              <span class="dossier-time-badge" style="background:rgba(46,204,113,0.15); color:#2ecc71; border-color:rgba(46,204,113,0.35);">Active · 2024 – Present</span>
+              <h3 class="dossier-role">Technical Lead (Health-O-Tech Club)</h3>
+              <span class="dossier-time-badge">Sep 2025 – Sep 2026</span>
             </div>
             <div class="dossier-org">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
@@ -4712,12 +5451,12 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           </div>
           <div class="wp-at-rest">
             <span class="wp-pos">Software Engineer Intern</span>
-            <span class="wp-time">Jul 2026 – Present</span>
+            <span class="wp-time">Jul 2026 – Nov 2026</span>
           </div>
           <div class="wp-dossier wp-dossier--below">
             <div class="dossier-top">
               <h3 class="dossier-role">Software Engineer Intern</h3>
-              <span class="dossier-time-badge" style="background:rgba(46,204,113,0.15); color:#2ecc71; border-color:rgba(46,204,113,0.35);">Active · Jul 2026 – Present</span>
+              <span class="dossier-time-badge">Jul 2026 – Nov 2026</span>
             </div>
             <div class="dossier-org">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
@@ -4761,23 +5500,21 @@ body.light-theme .theme-toggle .t-dark { display: none; }
 
   <div class="certs-head">
     <h2 class="display h-sec" data-rv="up">My Certificates.</h2>
-    <p class="body-lg" data-rv="up">Rigorous credentials spanning cloud architecture, operating systems, enterprise database foundations, predictive analytics, and scientific computing. Formally validated by AWS, Google, Oracle, Deloitte, NPTEL (IITs), and MathWorks.</p>
+    <p class="body-lg" data-rv="up">Verified credentials spanning cloud architecture, operating systems, enterprise infrastructure, predictive analytics, and scientific computing across AWS, Google, Oracle University, Deloitte, NPTEL (IIT Kharagpur), and MathWorks.</p>
   </div>
 
   <!-- Interactive Controls Bar -->
   <div class="cert-controls" data-rv="up">
     <div class="cert-filters" id="cert-filters">
-      <button type="button" class="cert-filter-btn active" data-filter="all" data-cursor>All Credentials <span style="opacity:0.75; font-size:10px;">(11)</span></button>
       <button type="button" class="cert-filter-btn active" data-filter="all" data-cursor>All Credentials <span style="opacity:0.75; font-size:10px;">(10)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="cloud" data-cursor>Cloud (AWS &amp; NPTEL) <span style="opacity:0.75; font-size:10px;">(3)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="systems" data-cursor>Systems &amp; Google <span style="opacity:0.75; font-size:10px;">(2)</span></button>
-      <button type="button" class="cert-filter-btn" data-filter="enterprise" data-cursor>Enterprise &amp; Oracle <span style="opacity:0.75; font-size:10px;">(4)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="enterprise" data-cursor>Enterprise &amp; Oracle <span style="opacity:0.75; font-size:10px;">(3)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="analytics" data-cursor>Analytics &amp; Computing <span style="opacity:0.75; font-size:10px;">(2)</span></button>
     </div>
     <div class="cert-stat-badge">
       <span class="cert-stat-dot"></span>
-      <span>Live 3D Makimono Archive · Official Accreditations</span>
+      <span>Live 3D Makimono Archive · 10 Verified Accreditations</span>
     </div>
   </div>
 
@@ -4786,7 +5523,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <div class="cert-vault-frame">
       <iframe
         id="ashen-press-shelf"
-        src="/landing-pages/ashen-press.html?v=12"
+        src="/landing-pages/ashen-press.html?v=13"
         title="My Certificates — 3D Makimono Scroll Vault"
         loading="lazy"
         onload="try{this.contentWindow.postMessage({type:'THEME_CHANGE',theme:window.THEME?window.THEME.current:'dark'},'*')}catch(e){}"
@@ -5056,20 +5793,20 @@ body.light-theme .theme-toggle .t-dark { display: none; }
         <div>
           <h4>Chapters</h4>
           <ul>
-            <li><a href="#pathways" data-cursor><span>01 · My Projects</span><span class="jp-sub">実績</span></a></li>
+            <li><a href="#pathways" data-cursor><span>01 · Projects &amp; Case Studies</span><span class="jp-sub">実績</span></a></li>
             <li><a href="#gate" data-cursor><span>02 · Technical Arsenal</span><span class="jp-sub">技術</span></a></li>
-            <li><a href="#lessons" data-cursor><span>03 · My Journey</span><span class="jp-sub">軌跡</span></a></li>
+            <li><a href="#experience" data-cursor><span>03 · Experience Timeline</span><span class="jp-sub">経歴</span></a></li>
             <li><a href="#eternity" data-cursor><span>04 · Medals &amp; Certificates</span><span class="jp-sub">証書</span></a></li>
             <li><a href="#contact" data-cursor><span>05 · Contact Me</span><span class="jp-sub">交信</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>Journey</h4>
+          <h4>Experience</h4>
           <ul>
-            <li><a href="#lessons" data-cursor><span>DDPI Groups (Intern)</span></a></li>
-            <li><a href="#lessons" data-cursor><span>Health-o-Tech Lead</span></a></li>
-            <li><a href="#lessons" data-cursor><span>Health-o-Tech Core</span></a></li>
-            <li><a href="#lessons" data-cursor><span>VIT Bhopal (CSE)</span></a></li>
+            <li><a href="#experience" data-cursor><span>DDPI Groups (Jul–Nov 2026)</span></a></li>
+            <li><a href="#experience" data-cursor><span>Ambiguity Labs (Jun–Jul 2026)</span></a></li>
+            <li><a href="#experience" data-cursor><span>Health-o-Tech Lead (2025–2026)</span></a></li>
+            <li><a href="#experience" data-cursor><span>VIT Bhopal CSE (2023–2027)</span></a></li>
           </ul>
         </div>
         <div>
@@ -8401,7 +9138,11 @@ function wireNav() {
   addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
   addEventListener('resize', () => { if (vpW() > 820) closeMenu(); }, { passive:true });
   /* Which chapter each link actually points at, read off its href. */
-  const linkSec = links.map(l => SECS.indexOf(document.querySelector(l.getAttribute('href'))));
+  const linkSec = links.map(l => {
+    const href = l.getAttribute('href');
+    if (href === '#experience') return SECS.indexOf(document.getElementById('lessons'));
+    return SECS.indexOf(document.querySelector(href));
+  });
   let isTopHovered = false;
 
   function updateNav() {
@@ -8489,6 +9230,20 @@ function wireNav() {
       }
     });
   });
+
+  /* Case Study interactive screenshot switcher (CarePulse HIMS) */
+  const cpImg = document.getElementById('carepulse-preview-img');
+  const cpTabs = $$('#carepulse-shot-switcher .cs-shot-tab');
+  if (cpImg && cpTabs.length) {
+    cpTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        cpTabs.forEach(t => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        if (tab.dataset.shot) cpImg.src = tab.dataset.shot;
+        if (tab.dataset.alt) cpImg.alt = tab.dataset.alt;
+      });
+    });
+  }
 }
 
 function wireFocus() {

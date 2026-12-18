@@ -4,7 +4,7 @@ import "./globals.css";
 const SITE_URL = "https://www.rawwat.com";
 const SITE_TITLE = "Vishwajeet Rawat — Personal Developer Portfolio";
 const SITE_DESCRIPTION =
-  "Personal developer portfolio of Vishwajeet Rawat — Full Stack Developer and Software Engineer Intern at DDPI Groups, specializing in Next.js, TypeScript, React, Node.js, cloud infrastructure, and AI integrations.";
+  "Personal developer portfolio of Vishwajeet Rawat — Full Stack & Backend Software Engineer (SWE Intern at DDPI Groups Jul–Nov 2026 and Ambiguity Labs), building CarePulse HIMS, transactional PostgreSQL/Prisma backends, multi-model AI pipelines, and production AWS/Vercel systems.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

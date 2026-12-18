@@ -1,21 +1,33 @@
 # Vishwajeet Rawat — Personal Developer Portfolio
 
 > Canonical website: https://www.rawwat.com/
-> Type: Personal Developer Portfolio (not a SaaS product or documentation site)
+> Type: Personal Developer Portfolio (Full Stack & Backend Software Engineer)
 
 ## Summary
-This is the personal developer portfolio of **Vishwajeet Rawat**, a Full Stack Developer and Software Engineer Intern at Doddapaneni Group (DDPI Groups), pursuing a B.Tech in Computer Science and Engineering at VIT Bhopal University.
+This is the personal developer portfolio of **Vishwajeet Rawat**, a Full Stack and Backend Software Engineer pursuing a B.Tech in Computer Science and Engineering at VIT Bhopal University (2023–2027), with SWE internship experience at **Doddapaneni Group (DDPI Groups)** (`Jul 2026 – Nov 2026`) and **Ambiguity Labs** (`Jun 2026 – Jul 2026`).
 
-## Featured Projects
-- **AI Resume Analyzer** (https://vr-resume-analysis.vercel.app/): Next.js, TypeScript, Gemini, Groq, and Zod ATS platform with 95% parsing accuracy across 100+ resumes and multi-model fallback.
-- **Wedding Budget Platform** (https://vr-budget-calculator.vercel.app/): React, Node.js, Express, MongoDB, and Clerk deterministic pricing engine supporting 15+ configurations.
-- **Modern URL Shortener** (https://github.com/vishurawat1): React, Node.js, Express, MongoDB, and Recharts microservice with NanoID redirection and QR generation.
+## Featured Projects & Case Studies
+- **CarePulse HIMS — Hospital Information Management System** (https://carepulse-hims.vercel.app/ | https://github.com/vishurawat1/carepulse-hims): Flagship backend engineering MVP built with Next.js 16, strict TypeScript, PostgreSQL (Neon), Prisma ORM, and JWT RBAC. Implements an 8-step clinical workflow with nullable `activeSlotKey` double-booking prevention, atomic IPD bed locking inside `prisma.$transaction`, server-recalculated itemized billing, and Admin Override audit logging.
+- **AI Resume Analyzer** (https://vr-resume-analysis.vercel.app/ | https://github.com/vishurawat1/resume-analysis): Next.js, TypeScript, Firebase Firestore, Groq, Gemini, Zod, and `@react-pdf/renderer` ATS platform featuring SHA-256 prompt caching, sliding-window rate limiting, and multi-model fallback with 95% parsing accuracy across 100+ test resumes.
+- **KS Farms Banquet OS (Wedding Budget Platform)** (https://vr-budget-calculator.vercel.app/): React, Node.js, Express, MongoDB, and Clerk authentication pricing engine evaluating 15+ custom banquet configurations with 30% UI redundancy reduction.
 
-## Experience & Education
-- **Software Engineer Intern — Doddapaneni Group (DDPI Groups)** (Jul 2026 – Present): Full-stack web platform engineering with Next.js, React, Node.js, Express, MongoDB, AWS EC2/VPC, and Vercel.
+## Experience & Education Timeline
+- **Software Engineer Intern — Doddapaneni Group (DDPI Groups)** (Jul 2026 – Nov 2026): Full-stack MERN & Next.js platform (+25% engagement), 15% endpoint latency reduction via compound MongoDB indexing & aggregation pipelines, and AWS EC2/VPC + Vercel deployments.
 - **Software Engineer Intern — Ambiguity Labs** (Jun 2026 – Jul 2026): Programmatic data labeling workflows using Snorkel AI and automated Docker test suites.
-- **Technical Lead & Core Technical Member — Health-o-Tech Club, VIT Bhopal** (2023 – Present): Led a 10-member technical team supporting 500+ active users and reviewed 30+ pull requests.
-- **B.Tech in Computer Science and Engineering — VIT Bhopal University** (2023 – 2027).
+- **Technical Lead (formerly Technical Co-Lead) — Health-o-Tech Club, VIT Bhopal** (Sep 2025 – Sep 2026; Core Member 2023 – 2024): Led a 10-member technical team supporting 500+ active users at 99.9% uptime and reviewed 30+ PRs.
+- **B.Tech in Computer Science and Engineering — VIT Bhopal University** (Aug 2023 – Jun 2027 · CGPA: 7.9).
+
+## Verified Certifications (10)
+1. Cloud Computing (Elite · 87%) — NPTEL · IIT Kharagpur (Jul–Oct 2026, `NPTEL26CS150MANUAL0020816`)
+2. Oracle Cloud Infrastructure Certified Foundations Associate — Oracle University (17 Sept 2026, `102926422OCI26FNDCFA`)
+3. Marketing Analytics (Elite + Gold · 90%) — NPTEL · IIT Kharagpur (Jan–Apr 2026, `NPTEL26MG33S1052403096`)
+4. Google IT Support Certificate — Google Career Certificates (02 Feb 2026, Credly `ET2H2Avf`)
+5. The Bits and Bytes of Computer Networking — Google · Coursera (15 Nov 2025, `OA0HK850IQDX`)
+6. Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle University (18 Oct 2025, `102926422OCI25AICFA`)
+7. Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02) — AWS Training & Certification (17 Sept 2025)
+8. AWS Technical Essentials — AWS Training & Certification (17 Sept 2025)
+9. Technology Job Simulation — Deloitte · Forage (04 Jul 2025, `8WExfxS2YXNx6f6CQ`)
+10. MATLAB Onramp (100% Complete) — MathWorks (23 Aug 2023)
 
 ## Contact
 - Website: https://www.rawwat.com/
