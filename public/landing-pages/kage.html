@@ -167,7 +167,7 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .nav-links{ display:flex; gap:clamp(18px,2.6vw,46px); margin-left:auto; }
 .nav-link{
   position:relative; font-size:11px; font-weight:500; letter-spacing:.2em; text-transform:uppercase;
-  color:var(--bone-dim); display:block; height:15px; line-height:15px; overflow:hidden;
+  color:var(--bone-dim); display:block; height:15px; line-height:15px; overflow:hidden; white-space:nowrap;
 }
 .nav-link span{ display:block; height:15px; line-height:15px; transition:transform .55s var(--ease-out), color .3s; }
 .nav-link .alt{ position:absolute; inset:0; transform:translate3d(0,100%,0); color:var(--bone); letter-spacing:.32em; }
@@ -934,183 +934,11 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
   margin:0;
 }
 
-/* ============================================================= Dedicated Experience Timeline */
-.exp-timeline-sec{
-  position:relative;
-  padding:clamp(72px,10vh,120px) var(--pad) clamp(56px,8vh,88px);
-  z-index:5;
-}
-.exp-header-row{
-  display:flex;
-  align-items:flex-end;
-  justify-content:space-between;
-  gap:20px;
-  flex-wrap:wrap;
-  margin-bottom:clamp(28px,4vw,44px);
-}
-.exp-heading{
-  font-family:var(--font-heading);
-  font-size:clamp(26px,3vw,42px);
-  font-weight:400;
-  font-style:normal;
-  letter-spacing:-0.02em;
-  color:var(--bone);
-  margin:6px 0 8px;
-  line-height:1.1;
-}
-.exp-lead{
-  font-size:14px;
-  line-height:1.6;
-  color:var(--bone-dim);
-  max-width:60ch;
-  margin:0;
-}
-.exp-map-jump{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  padding:9px 16px;
-  border-radius:999px;
-  background:rgba(223,231,224,.06);
-  border:1px solid rgba(223,231,224,.16);
-  color:var(--bone);
-  font-size:11px;
-  font-weight:500;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  white-space:nowrap;
-  transition:all .22s ease;
-}
-.exp-map-jump:hover{
-  border-color:var(--vermilion);
-  background:rgba(224,35,28,.14);
-  color:#fff;
-  transform:translateY(-1px);
-}
-.exp-rail{
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  gap:20px;
-  padding-left:28px;
-}
-.exp-rail::before{
-  content:'';
-  position:absolute;
-  left:8px;
-  top:10px;
-  bottom:10px;
-  width:2px;
-  background:linear-gradient(180deg, var(--vermilion), rgba(212,175,55,.45) 60%, rgba(223,231,224,.12));
-}
-.exp-item{
-  position:relative;
-}
-.exp-dot{
-  position:absolute;
-  left:-26px;
-  top:22px;
-  width:14px;
-  height:14px;
-  border-radius:50%;
-  background:var(--ink);
-  border:2.5px solid var(--vermilion);
-  box-shadow:0 0 12px rgba(224,35,28,.55);
-}
-.exp-dot.is-edu{
-  border-color:#d4af37;
-  box-shadow:0 0 10px rgba(212,175,55,.4);
-}
-.exp-card{
-  padding:clamp(18px,2.4vw,28px);
-  border-radius:16px;
-  background:linear-gradient(145deg, rgba(12,17,24,.88), rgba(6,9,14,.94));
-  border:1px solid rgba(223,231,224,.11);
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
-  transition:border-color .25s ease;
-}
-.exp-card:hover{
-  border-color:rgba(224,35,28,.35);
-}
-.exp-card-top{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:14px;
-  flex-wrap:wrap;
-  margin-bottom:10px;
-}
-.exp-role{
-  font-family:var(--font-heading);
-  font-size:clamp(17px,1.5vw,21px);
-  font-weight:500;
-  font-style:normal;
-  color:var(--bone);
-  margin:0 0 4px 0;
-}
-.exp-org{
-  font-size:13px;
-  color:#cbd5e1;
-  font-weight:400;
-}
-.exp-date-badge{
-  padding:5px 12px;
-  border-radius:999px;
-  font-size:11px;
-  font-weight:600;
-  letter-spacing:.05em;
-  background:rgba(224,35,28,.12);
-  border:1px solid rgba(224,35,28,.32);
-  color:#fca5a5;
-  white-space:nowrap;
-}
-.exp-date-badge.is-edu{
-  background:rgba(212,175,55,.12);
-  border-color:rgba(212,175,55,.32);
-  color:#fde68a;
-}
-.exp-bullets{
-  list-style:none;
-  padding:0;
-  margin:10px 0 14px 0;
-  display:flex;
-  flex-direction:column;
-  gap:6px;
-}
-.exp-bullets li{
-  font-size:13px;
-  line-height:1.58;
-  color:#c4cec8;
-  padding-left:16px;
-  position:relative;
-}
-.exp-bullets li::before{
-  content:'▹';
-  position:absolute;
-  left:0;
-  color:var(--vermilion);
-}
-.exp-tags{
-  display:flex;
-  flex-wrap:wrap;
-  gap:6px;
-}
-.exp-tag{
-  font-size:10.5px;
-  padding:3px 9px;
-  border-radius:5px;
-  background:rgba(223,231,224,.05);
-  border:1px solid rgba(223,231,224,.10);
-  color:var(--bone-dim);
-}
 @media (max-width:980px){
   .cs-card{ grid-template-columns:1fr; }
 }
 @media (max-width:640px){
   .cs-pillars{ grid-template-columns:1fr; }
-  .exp-rail{ padding-left:20px; }
-  .exp-dot{ left:-18px; }
 }
 
 /* ------------------------------------------------- the lights in the stills
@@ -1549,13 +1377,13 @@ body[data-layout-curriculum="b"] .cur-head h2 {
   gap: 6px;
 }
 .mq-dot {
-  width: 26px;
-  height: 26px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  border: 1px solid rgba(223, 231, 224, 0.14);
-  background: rgba(223, 231, 224, 0.05);
+  border: 1px solid rgba(223, 231, 224, 0.16);
+  background: rgba(223, 231, 224, 0.06);
   color: var(--bone-dim);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -1642,49 +1470,49 @@ body[data-layout-curriculum="b"] .cur-head h2 {
 /* Waypoint Beacon Pin */
 .wp-beacon {
   position: relative;
-  width: 38px;
-  height: 38px;
+  width: 56px;
+  height: 56px;
   display: grid;
   place-items: center;
   cursor: pointer;
 }
 .wp-radar {
   position: absolute;
-  width: 48px;
-  height: 48px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
-  border: 1px solid rgba(224, 35, 28, 0.55);
+  border: 1.5px solid rgba(224, 35, 28, 0.6);
   animation: wpRadarPulse 2.2s infinite ease-out;
   pointer-events: none;
 }
 @keyframes wpRadarPulse {
-  0% { transform: scale(0.6); opacity: 1; }
-  100% { transform: scale(1.6); opacity: 0; }
+  0% { transform: scale(0.65); opacity: 1; }
+  100% { transform: scale(1.65); opacity: 0; }
 }
 .wp-core {
-  width: 26px;
-  height: 26px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   background: linear-gradient(135deg, #ff6a4d, #e0231c);
-  border: 2px solid #fff;
-  box-shadow: 0 0 20px rgba(224, 35, 28, 0.85);
+  border: 2.5px solid #fff;
+  box-shadow: 0 0 24px rgba(224, 35, 28, 0.9);
   display: grid;
   place-items: center;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   color: #fff;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .map-waypoint:hover .wp-core,
 .map-waypoint.is-current .wp-core {
-  transform: scale(1.15);
-  box-shadow: 0 0 28px rgba(224, 35, 28, 1);
+  transform: scale(1.16);
+  box-shadow: 0 0 34px rgba(224, 35, 28, 1);
 }
 .wp-seal-kanji {
   position: absolute;
-  top: -20px;
+  top: -22px;
   font-family: 'NotoJP', serif;
-  font-size: 12px;
+  font-size: 13px;
   color: #ff9a3c;
   font-weight: 600;
   text-shadow: 0 0 8px rgba(0, 0, 0, 0.9);
@@ -1696,11 +1524,11 @@ body[data-layout-curriculum="b"] .cur-head h2 {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  margin-top: 14px;
-  background: rgba(10, 14, 20, 0.9);
-  border: 1px solid rgba(212, 175, 55, 0.25);
-  border-radius: 8px;
-  padding: 8px 14px;
+  margin-top: 12px;
+  background: rgba(10, 14, 20, 0.92);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 9px;
+  padding: 9px 15px;
   white-space: nowrap;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -1723,6 +1551,18 @@ body[data-layout-curriculum="b"] .cur-head h2 {
   color: #ff9a3c;
   font-weight: 500;
   letter-spacing: 0.05em;
+}
+.wp-hover-cue {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(223, 231, 224, 0.12);
+  width: 100%;
+  text-align: center;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 158, 153, 0.92);
+  font-weight: 500;
 }
 .map-waypoint:hover .wp-at-rest,
 .map-waypoint.is-open .wp-at-rest {
@@ -1751,10 +1591,10 @@ body[data-layout-curriculum="b"] .cur-head h2 {
   overflow-y: auto;
 }
 .wp-dossier--above {
-  bottom: 48px;
+  bottom: 58px;
 }
 .wp-dossier--below {
-  top: 48px;
+  top: 58px;
 }
 .map-waypoint:hover .wp-dossier,
 .map-waypoint.is-open .wp-dossier {
@@ -3212,26 +3052,20 @@ body.light-theme .card-hover-info p {
   color: #475569;
 }
 
-/* Light Theme - Case Studies & Dedicated Experience Timeline */
+/* Light Theme - Case Studies */
 body.light-theme .cs-heading,
-body.light-theme .cs-title,
-body.light-theme .exp-heading,
-body.light-theme .exp-role {
+body.light-theme .cs-title {
   color: #0f172a !important;
 }
-body.light-theme .cs-sub,
-body.light-theme .exp-lead,
-body.light-theme .exp-org {
+body.light-theme .cs-sub {
   color: #475569 !important;
 }
-body.light-theme .cs-card,
-body.light-theme .exp-card {
+body.light-theme .cs-card {
   background: linear-gradient(145deg, rgba(255,255,255,0.92), rgba(244,247,250,0.96)) !important;
   border: 1px solid rgba(15,23,42,0.12) !important;
   box-shadow: 0 14px 36px -12px rgba(15,23,42,0.08) !important;
 }
-body.light-theme .cs-card:hover,
-body.light-theme .exp-card:hover {
+body.light-theme .cs-card:hover {
   border-color: rgba(220,38,38,0.40) !important;
 }
 body.light-theme .cs-shot-frame {
@@ -3239,9 +3073,7 @@ body.light-theme .cs-shot-frame {
 }
 body.light-theme .cs-shot-tab,
 body.light-theme .cs-stack-chip,
-body.light-theme .cs-btn-repo,
-body.light-theme .exp-tag,
-body.light-theme .exp-map-jump {
+body.light-theme .cs-btn-repo {
   background: rgba(15,23,42,0.05) !important;
   border-color: rgba(15,23,42,0.14) !important;
   color: #1e293b !important;
@@ -3258,22 +3090,8 @@ body.light-theme .cs-pillar {
 body.light-theme .cs-pillar h4 {
   color: #b91c1c !important;
 }
-body.light-theme .cs-pillar p,
-body.light-theme .exp-bullets li {
+body.light-theme .cs-pillar p {
   color: #334155 !important;
-}
-body.light-theme .exp-dot {
-  background: #ffffff;
-}
-body.light-theme .exp-date-badge {
-  background: rgba(220,38,38,0.10);
-  border-color: rgba(220,38,38,0.28);
-  color: #b91c1c;
-}
-body.light-theme .exp-date-badge.is-edu {
-  background: rgba(180,140,60,0.14);
-  border-color: rgba(180,140,60,0.34);
-  color: #854d0e;
 }
 
 /* Light Theme - Skills Section */
@@ -3592,6 +3410,11 @@ body.light-theme .wp-pos {
 body.light-theme .wp-time {
   color: #b45309 !important;
   font-weight: 600 !important;
+}
+
+body.light-theme .wp-hover-cue {
+  border-top-color: rgba(15, 23, 42, 0.10);
+  color: #b91c1c;
 }
 
 body.light-theme .wp-seal-kanji {
@@ -4033,7 +3856,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
   <nav class="nav-links" id="navlinks">
     <a class="nav-link" href="#pathways" data-cursor><span>Projects</span><span class="alt">実績</span></a>
     <a class="nav-link" href="#gate" data-cursor><span>Skills</span><span class="alt">技術</span></a>
-    <a class="nav-link" href="#experience" data-cursor><span>Experience</span><span class="alt">経歴</span></a>
+    <a class="nav-link" href="#lessons" data-cursor><span>Experience &amp; Timeline</span><span class="alt">経歴・軌跡</span></a>
     <a class="nav-link" href="#eternity" data-cursor><span>Certificates</span><span class="alt">証書</span></a>
     <a class="nav-link" href="#contact" data-cursor><span>Contact</span><span class="alt">交信</span></a>
   </nav>
@@ -5028,132 +4851,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
   </div>
 </section>
 
-<!-- ============================================================ chapter III: My Journey (Ancient Treasure Map) -->
-<!-- ============================================================ chapter III-A: Dedicated Experience & Education Timeline -->
-<section class="sec exp-timeline-sec" id="experience">
-  <div class="sec-head" data-rv="fade">
-    <span class="k"><b>03</b> — Experience &amp; Education</span><span class="rule"></span><span class="k jp">職務経歴・学歴</span>
-  </div>
-
-  <div class="exp-header-row" data-rv="up">
-    <div>
-      <span class="eyebrow" style="color:var(--vermilion); display:block; margin-bottom:4px;">Employment, Leadership &amp; Academics</span>
-      <h2 class="display exp-heading">Experience Timeline</h2>
-      <p class="exp-lead">Hands-on full-stack production engineering, containerized AI workflow automation, and leading a 10-member technical squad at VIT Bhopal.</p>
-    </div>
-    <a href="#lessons" class="exp-map-jump" data-cursor>
-      <span>Explore Interactive Route Map</span>
-      <span>↓</span>
-    </a>
-  </div>
-
-  <div class="exp-rail" data-rv="up">
-    <!-- 1. DDPI Groups -->
-    <article class="exp-item">
-      <span class="exp-dot" aria-hidden="true"></span>
-      <div class="exp-card">
-        <div class="exp-card-top">
-          <div>
-            <h3 class="exp-role">Software Engineer Intern</h3>
-            <div class="exp-org">Doddapaneni Group (DDPI Groups) · Bangalore Rural, Karnataka, India (Remote)</div>
-          </div>
-          <span class="exp-date-badge">Jul 2026 – Nov 2026</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Engineered a full-stack web platform using Next.js, React.js, Node.js, Express.js, and MongoDB (MERN stack), increasing user engagement metrics by 25% through optimized application workflows.</li>
-          <li>Reduced data endpoint latency by 15% by implementing compound indexing strategies and optimizing MongoDB aggregation pipelines for high-traffic queries.</li>
-          <li>Managed production multi-tier infrastructure deployments using Vercel and containerized AWS EC2/VPC environments, maintaining reliable CI/CD pipelines across development and production stages.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Next.js</span>
-          <span class="exp-tag">React.js</span>
-          <span class="exp-tag">Node.js &amp; Express</span>
-          <span class="exp-tag">MongoDB Indexing</span>
-          <span class="exp-tag">AWS EC2 / VPC</span>
-          <span class="exp-tag">Vercel CI/CD</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- 2. Ambiguity Labs -->
-    <article class="exp-item">
-      <span class="exp-dot" aria-hidden="true"></span>
-      <div class="exp-card">
-        <div class="exp-card-top">
-          <div>
-            <h3 class="exp-role">Software Engineer Intern</h3>
-            <div class="exp-org">Ambiguity Labs · Hyderabad, Telangana, India (Remote)</div>
-          </div>
-          <span class="exp-date-badge">Jun 2026 – Jul 2026</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Contributed to training data workflows for web development and cryptocurrency-focused use cases using the Snorkel AI platform for programmatic data labeling.</li>
-          <li>Wrote and executed automated test suites within Docker containers to validate application and model behavior in a consistent, reproducible environment.</li>
-          <li>Collaborated with the engineering team to support model training pipelines and containerized verification across data-centric AI/ML workflows.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Snorkel AI</span>
-          <span class="exp-tag">Docker</span>
-          <span class="exp-tag">Python</span>
-          <span class="exp-tag">Automated Testing</span>
-          <span class="exp-tag">AI Data Pipelines</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- 3. Health-O-Tech Technical Lead -->
-    <article class="exp-item">
-      <span class="exp-dot" aria-hidden="true"></span>
-      <div class="exp-card">
-        <div class="exp-card-top">
-          <div>
-            <h3 class="exp-role">Technical Lead (formerly Technical Co-Lead)</h3>
-            <div class="exp-org">Health-O-Tech Club · VIT Bhopal University</div>
-          </div>
-          <span class="exp-date-badge">Sep 2025 – Sep 2026</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Promoted to Technical Lead to manage a 10-member engineering team architecting an event management and registration platform serving 500+ active users with 99.9% uptime during peak registration loads.</li>
-          <li>Reviewed and optimized 30+ pull requests, enforcing structured code reviews, reusable custom React hooks, and frontend performance standards across the team.</li>
-          <li>Previously served as Core Technical Member (2023 – 2024), building modular React.js + Tailwind CSS UI libraries and mentoring 50+ students in frontend workshops.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">Team Leadership (10 Devs)</span>
-          <span class="exp-tag">Code Reviews (30+ PRs)</span>
-          <span class="exp-tag">React.js</span>
-          <span class="exp-tag">Tailwind CSS</span>
-          <span class="exp-tag">Git Workflows</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- 4. Education -->
-    <article class="exp-item">
-      <span class="exp-dot is-edu" aria-hidden="true"></span>
-      <div class="exp-card">
-        <div class="exp-card-top">
-          <div>
-            <h3 class="exp-role">B.Tech in Computer Science and Engineering</h3>
-            <div class="exp-org">VIT Bhopal University · CGPA: 7.9 / 10.0</div>
-          </div>
-          <span class="exp-date-badge is-edu">Aug 2023 – Jun 2027</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Core coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks, and Cloud Architecture.</li>
-          <li>Solved 150+ DSA problems on LeetCode &amp; competitive platforms; Finalist at HackIndore 2025 building a municipality management platform for large-scale geographic datasets.</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">DSA</span>
-          <span class="exp-tag">DBMS</span>
-          <span class="exp-tag">Operating Systems</span>
-          <span class="exp-tag">Computer Networks</span>
-          <span class="exp-tag">C++ · Java · Python</span>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
+<!-- ============================================================ chapter III: Experience & Timeline -->
 <section class="sec sec--journey-pinned" id="lessons" data-cam="3">
   <!-- Pinned Sticky Viewport Stage -->
   <div class="journey-pinned-stage" id="journey-pinned-stage">
@@ -5162,9 +4860,9 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <div class="journey-stage-header">
       <div class="jsh-left">
         <div class="sec-head-mini">
-          <span class="k"><b>03</b> — My Journey</span><span class="rule"></span><span class="k jp">探検絵巻・軌跡</span>
+          <span class="k"><b>03</b> — Experience &amp; Timeline</span><span class="rule"></span><span class="k jp">職務経歴・軌跡</span>
         </div>
-        <h2 class="display jsh-title">My Journey</h2>
+        <h2 class="display jsh-title">Experience &amp; Timeline</h2>
       </div>
 
       <div class="jsh-center">
@@ -5181,7 +4879,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
 
       <div class="jsh-right">
         <div class="map-nav-hints">
-          <span class="mnh-hint">✦ Scroll to traverse path · Hover waypoint for dossier</span>
+          <span class="mnh-hint">✦ Hover any node for more info · Scroll to traverse</span>
           <div class="map-quick-dots" id="map-quick-dots">
             <button class="mq-dot is-active" data-wp="0" aria-label="Waypoint 1: B.Tech CSE">01</button>
             <button class="mq-dot" data-wp="1" aria-label="Waypoint 2: Core Member">02</button>
@@ -5287,6 +4985,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <div class="wp-at-rest">
             <span class="wp-pos">B.Tech in Computer Science &amp; Engineering</span>
             <span class="wp-time">2023 – 2027</span>
+            <span class="wp-hover-cue">Hover for more info</span>
           </div>
           <div class="wp-dossier wp-dossier--above">
             <div class="dossier-top">
@@ -5330,6 +5029,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <div class="wp-at-rest">
             <span class="wp-pos">Core Technical Member</span>
             <span class="wp-time">2023 – 2024</span>
+            <span class="wp-hover-cue">Hover for more info</span>
           </div>
           <div class="wp-dossier wp-dossier--below">
             <div class="dossier-top">
@@ -5370,6 +5070,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <div class="wp-at-rest">
             <span class="wp-pos">Technical Lead</span>
             <span class="wp-time">Sep 2025 – Sep 2026</span>
+            <span class="wp-hover-cue">Hover for more info</span>
           </div>
           <div class="wp-dossier wp-dossier--above">
             <div class="dossier-top">
@@ -5411,6 +5112,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <div class="wp-at-rest">
             <span class="wp-pos">Software Engineer Intern</span>
             <span class="wp-time">Jun 2026 – Jul 2026</span>
+            <span class="wp-hover-cue">Hover for more info</span>
           </div>
           <div class="wp-dossier wp-dossier--below">
             <div class="dossier-top">
@@ -5452,6 +5154,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <div class="wp-at-rest">
             <span class="wp-pos">Software Engineer Intern</span>
             <span class="wp-time">Jul 2026 – Nov 2026</span>
+            <span class="wp-hover-cue">Hover for more info</span>
           </div>
           <div class="wp-dossier wp-dossier--below">
             <div class="dossier-top">
@@ -5795,7 +5498,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <ul>
             <li><a href="#pathways" data-cursor><span>01 · Projects &amp; Case Studies</span><span class="jp-sub">実績</span></a></li>
             <li><a href="#gate" data-cursor><span>02 · Technical Arsenal</span><span class="jp-sub">技術</span></a></li>
-            <li><a href="#experience" data-cursor><span>03 · Experience Timeline</span><span class="jp-sub">経歴</span></a></li>
+            <li><a href="#lessons" data-cursor><span>03 · Experience &amp; Timeline</span><span class="jp-sub">経歴</span></a></li>
             <li><a href="#eternity" data-cursor><span>04 · Medals &amp; Certificates</span><span class="jp-sub">証書</span></a></li>
             <li><a href="#contact" data-cursor><span>05 · Contact Me</span><span class="jp-sub">交信</span></a></li>
           </ul>
@@ -5803,10 +5506,10 @@ body.light-theme .theme-toggle .t-dark { display: none; }
         <div>
           <h4>Experience</h4>
           <ul>
-            <li><a href="#experience" data-cursor><span>DDPI Groups (Jul–Nov 2026)</span></a></li>
-            <li><a href="#experience" data-cursor><span>Ambiguity Labs (Jun–Jul 2026)</span></a></li>
-            <li><a href="#experience" data-cursor><span>Health-o-Tech Lead (2025–2026)</span></a></li>
-            <li><a href="#experience" data-cursor><span>VIT Bhopal CSE (2023–2027)</span></a></li>
+            <li><a href="#lessons" data-cursor><span>DDPI Groups (Jul–Nov 2026)</span></a></li>
+            <li><a href="#lessons" data-cursor><span>Ambiguity Labs (Jun–Jul 2026)</span></a></li>
+            <li><a href="#lessons" data-cursor><span>Health-o-Tech Lead (2025–2026)</span></a></li>
+            <li><a href="#lessons" data-cursor><span>VIT Bhopal CSE (2023–2027)</span></a></li>
           </ul>
         </div>
         <div>
@@ -9102,7 +8805,7 @@ function wireHeroExit() {
 function wireNav() {
   let last = 0;
   const rail = $('#rail');
-  const names = ['The Hidden Gate', 'My Projects', 'Technical Arsenal', 'My Journey', 'Medals & Certificates', 'Contact Me'];
+  const names = ['Home', 'Projects & Case Studies', 'Technical Arsenal', 'Experience & Timeline', 'Medals & Certificates', 'Contact Me'];
   SECS.forEach((s, i) => {
     const b = document.createElement('button');
     b.innerHTML = '<i></i>'; b.title = names[i] || '';
@@ -9138,11 +8841,7 @@ function wireNav() {
   addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
   addEventListener('resize', () => { if (vpW() > 820) closeMenu(); }, { passive:true });
   /* Which chapter each link actually points at, read off its href. */
-  const linkSec = links.map(l => {
-    const href = l.getAttribute('href');
-    if (href === '#experience') return SECS.indexOf(document.getElementById('lessons'));
-    return SECS.indexOf(document.querySelector(href));
-  });
+  const linkSec = links.map(l => SECS.indexOf(document.querySelector(l.getAttribute('href'))));
   let isTopHovered = false;
 
   function updateNav() {

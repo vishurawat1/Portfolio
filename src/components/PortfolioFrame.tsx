@@ -7,7 +7,7 @@ export function PortfolioFrame() {
     <div className="shader-frame">
       <LandingPageFrame
         title="Vishwajeet Rawat — Personal Developer Portfolio"
-        sourceUrl="/landing-pages/kage.html?v=28"
+        sourceUrl="/landing-pages/kage.html?v=29"
       />
     </div>
   );
