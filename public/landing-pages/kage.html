@@ -3,8 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vishwajeet Rawat</title>
-<meta name="description" content="Software developer, fullstack developer currently working at DDPI groups.">
+<title>Vishwajeet Rawat — Personal Developer Portfolio</title>
+<meta name="description" content="Personal developer portfolio of Vishwajeet Rawat — Full Stack Developer and Software Engineer Intern at DDPI Groups, specializing in Next.js, TypeScript, React, Node.js, cloud infrastructure, and AI integrations.">
+<link rel="canonical" href="https://www.rawwat.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vishwajeet Rawat — Personal Developer Portfolio">
+<meta property="og:description" content="Personal developer portfolio of Vishwajeet Rawat — Full Stack Developer specializing in scalable backend systems, cloud infrastructure, and modern web applications.">
+<meta property="og:url" content="https://www.rawwat.com/">
+<meta property="og:site_name" content="Vishwajeet Rawat — Personal Portfolio">
 <link rel="icon" type="image/png" href="/vr-logo-white-transparent.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/vr-logo-white-transparent.png">
@@ -195,6 +201,7 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .hero-btn{
   display:inline-flex; align-items:center; gap:6px; padding:8px 16px;
   font-size:11.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
+  white-space:nowrap;
   color:#f1f5f9; background:rgba(7,10,15,.85);
   border:1px solid rgba(255,255,255,.22); border-radius:7px;
   backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
@@ -213,6 +220,20 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .hero-btn-primary:hover{
   background:rgba(220,38,38,.98); border-color:#fca5a5;
   box-shadow:0 0 22px rgba(220,38,38,.65); color:#ffffff;
+}
+.hero-btn-whatsapp{
+  background:rgba(12,38,24,.86); border-color:rgba(37,211,102,.52); color:#ecfdf5;
+  box-shadow:0 4px 16px rgba(37,211,102,.22);
+}
+.hero-btn-whatsapp svg{
+  color:#25D366; flex-shrink:0; transition:color .25s var(--ease);
+}
+.hero-btn-whatsapp:hover{
+  background:rgba(22,163,74,.96); border-color:#4ade80; color:#ffffff;
+  box-shadow:0 0 22px rgba(37,211,102,.52);
+}
+.hero-btn-whatsapp:hover svg{
+  color:#ffffff;
 }
 .chapters, .peek{ display:none !important; }
 .chapters{
@@ -2006,7 +2027,7 @@ body[data-layout-closing="b"] #eternity h2 {
 .contact-btn{
   display:inline-flex; align-items:center; gap:6px; padding:7px 14px;
   border-radius:6px; font-size:10.5px; font-weight:500; letter-spacing:.03em;
-  text-decoration:none; cursor:pointer; transition:all .25s ease; user-select:none;
+  white-space:nowrap; text-decoration:none; cursor:pointer; transition:all .25s ease; user-select:none;
 }
 .contact-btn-primary{
   background:var(--vermilion); border:1px solid var(--vermilion); color:#fff;
@@ -2016,6 +2037,18 @@ body[data-layout-closing="b"] #eternity h2 {
   background:#c81f18; border-color:#c81f18; transform:translateY(-1px);
   box-shadow:0 0 16px rgba(224,35,28,.55);
 }
+.contact-btn-whatsapp{
+  background:rgba(16,185,129,.14); border:1px solid rgba(37,211,102,.52); color:#ecfdf5;
+  box-shadow:0 0 12px rgba(37,211,102,.18);
+}
+.contact-btn-whatsapp svg{
+  color:#25D366; flex-shrink:0; transition:color .25s ease;
+}
+.contact-btn-whatsapp:hover{
+  background:#16a34a; border-color:#4ade80; color:#fff; transform:translateY(-1px);
+  box-shadow:0 0 18px rgba(37,211,102,.48);
+}
+.contact-btn-whatsapp:hover svg{ color:#fff; }
 .contact-btn-ghost{
   background:rgba(223,231,224,.05); border:1px solid rgba(223,231,224,.14); color:var(--bone);
 }
@@ -2090,18 +2123,51 @@ body[data-layout-closing="b"] #eternity h2 {
   display:flex; justify-content:space-between; align-items:center;
   gap:16px; margin-top:20px; flex-wrap:wrap;
 }
+.contact-dispatch-cta-group{
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+}
 .contact-submit-btn{
   display:inline-flex; align-items:center; gap:8px; padding:11px 24px;
   border-radius:100px; background:var(--vermilion); border:1px solid var(--vermilion);
   color:#fff; font-size:11px; font-weight:500; letter-spacing:.12em;
-  text-transform:uppercase; cursor:pointer; transition:all .25s ease;
+  white-space:nowrap; text-transform:uppercase; cursor:pointer; transition:all .25s ease;
   box-shadow:0 0 14px rgba(224,35,28,.4);
 }
 .contact-submit-btn:hover{
   background:#c81f18; border-color:#c81f18; transform:translateY(-1px);
   box-shadow:0 0 20px rgba(224,35,28,.6);
 }
+.contact-whatsapp-btn{
+  display:inline-flex; align-items:center; gap:8px; padding:11px 22px;
+  border-radius:100px; background:rgba(12,38,24,.78); border:1px solid rgba(37,211,102,.52);
+  color:#ecfdf5; font-size:11px; font-weight:500; letter-spacing:.10em;
+  white-space:nowrap; text-transform:uppercase; text-decoration:none;
+  cursor:pointer; transition:all .25s ease;
+  box-shadow:0 0 14px rgba(37,211,102,.2);
+}
+.contact-whatsapp-btn svg{
+  color:#25D366; flex-shrink:0; transition:color .25s ease;
+}
+.contact-whatsapp-btn:hover{
+  background:#16a34a; border-color:#4ade80; color:#fff; transform:translateY(-1px);
+  box-shadow:0 0 20px rgba(37,211,102,.48);
+}
+.contact-whatsapp-btn:hover svg{ color:#fff; }
 .contact-dispatch-note{ font-size:10.5px; color:var(--muted); letter-spacing:.03em; }
+.contact-dispatch-note.is-success{ color:#2ed573; }
+.contact-dispatch-note.is-error{ color:#ff7a6b; }
+.contact-honeypot{
+  position:absolute; left:-9999px; top:auto; width:1px; height:1px;
+  opacity:0; pointer-events:none;
+}
+.contact-submit-btn:disabled{
+  opacity:.72; cursor:wait; transform:none;
+  box-shadow:0 0 10px rgba(224,35,28,.25);
+}
+.contact-submit-btn.is-sent{
+  background:#2ed573; border-color:#2ed573;
+  box-shadow:0 0 18px rgba(46,213,115,.45);
+}
 
 /* Contact & Colophon Section Architecture */
 footer.foot{
@@ -2601,6 +2667,11 @@ body.light-theme .pre-meta b {
 }
 
 /* Light Theme - Hero Typography & Badges */
+body.light-theme .hero-top .eyebrow {
+  color: #334155 !important;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.9) !important;
+}
+
 body.light-theme .display {
   text-shadow: 0 2px 24px rgba(255, 255, 255, 0.85);
   color: #0f172a;
@@ -2662,6 +2733,28 @@ body.light-theme .hero-btn-primary:hover {
   border-color: #991b1b !important;
   box-shadow: 0 6px 24px rgba(220, 38, 38, 0.55) !important;
   color: #ffffff !important;
+}
+
+body.light-theme .hero-btn-whatsapp {
+  background: rgba(240, 253, 244, 0.90) !important;
+  border-color: rgba(22, 163, 74, 0.48) !important;
+  color: #14532d !important;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.14) !important;
+}
+
+body.light-theme .hero-btn-whatsapp svg {
+  color: #16a34a;
+}
+
+body.light-theme .hero-btn-whatsapp:hover {
+  background: #16a34a !important;
+  border-color: #15803d !important;
+  box-shadow: 0 6px 22px rgba(22, 163, 74, 0.42) !important;
+  color: #ffffff !important;
+}
+
+body.light-theme .hero-btn-whatsapp:hover svg {
+  color: #ffffff;
 }
 
 body.light-theme .hero-side .v.jp {
@@ -3262,6 +3355,32 @@ body.light-theme .contact-submit-btn:hover {
   box-shadow: 0 6px 20px rgba(220, 38, 38, 0.5) !important;
 }
 
+body.light-theme .contact-btn-whatsapp,
+body.light-theme .contact-whatsapp-btn {
+  background: rgba(240, 253, 244, 0.94) !important;
+  border-color: rgba(22, 163, 74, 0.48) !important;
+  color: #14532d !important;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.12) !important;
+}
+
+body.light-theme .contact-btn-whatsapp svg,
+body.light-theme .contact-whatsapp-btn svg {
+  color: #16a34a;
+}
+
+body.light-theme .contact-btn-whatsapp:hover,
+body.light-theme .contact-whatsapp-btn:hover {
+  background: #16a34a !important;
+  border-color: #15803d !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(22, 163, 74, 0.42) !important;
+}
+
+body.light-theme .contact-btn-whatsapp:hover svg,
+body.light-theme .contact-whatsapp-btn:hover svg {
+  color: #ffffff;
+}
+
 body.light-theme .contact-dispatch-note {
   color: #64748b !important;
 }
@@ -3439,7 +3558,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <div class="pre-jp jp">影の道</div>
     <div class="pre-bar"><i id="pre-fill"></i></div>
     <div class="pre-meta">
-      <span>Raising the mountain temple</span><b><span id="pre-pct">0</span>%</b>
+      <span>Loading Personal Portfolio</span><b><span id="pre-pct">0</span>%</b>
     </div>
   </div>
 </div>
@@ -3451,7 +3570,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <img src="secret-pathways-assets/vr-logo-white-transparent.png" alt="Logo" class="brand-logo" width="38" height="38" style="object-fit: contain; width: 38px; height: 38px; display: block;">
     <span class="brand-tx" style="gap: 6px; padding-left: 2px;">
       <b>VISHWAJEET RAWAT</b>
-      <i style="letter-spacing: 0.14em; font-size: 8.5px; opacity: 0.85; padding-top: 3px;">Software developer, fullstack developer</i>
+      <i style="letter-spacing: 0.14em; font-size: 8.5px; opacity: 0.85; padding-top: 3px;">Full Stack Developer · Portfolio</i>
     </span>
   </a>
   <nav class="nav-links" id="navlinks">
@@ -3476,6 +3595,10 @@ body.light-theme .theme-toggle .t-dark { display: none; }
 <!-- ============================================================ hero -->
 <section class="hero" id="hero" data-cam="0">
   <div class="hero-top" style="max-width: min(640px, 58vw);">
+    <div class="eyebrow" data-rv="up" style="margin-bottom: 12px;">
+      <i class="dot"></i>
+      <span>Personal Developer Portfolio</span>
+    </div>
     <h1 class="display h-hero">
       <span class="mask-line"><span>Vishwajeet</span></span>
       <span class="mask-line"><span>Rawat.</span></span>
@@ -3494,6 +3617,12 @@ body.light-theme .theme-toggle .t-dark { display: none; }
     <div class="hero-links" data-rv="up" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;">
       <a href="https://drive.google.com/file/d/13ZUF7EYRlaXq0LyMTZ7gRmFJwbDXPTBh/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary" data-cursor>
         View résumé ↗
+      </a>
+      <a href="https://wa.me/917505579923?text=Hi%20Vishwajeet%2C%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-whatsapp" data-cursor aria-label="Send a Message on WhatsApp">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.69-1.41 1.32-1.95 1.4-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4.01.57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.32-.13.62.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.7-.17 1.39z"/>
+        </svg>
+        <span>Send a Message</span>
       </a>
       <a href="https://github.com/vishurawat1" target="_blank" rel="noopener noreferrer" class="hero-btn" data-cursor>
         GitHub ↗
@@ -4638,9 +4767,11 @@ body.light-theme .theme-toggle .t-dark { display: none; }
   <!-- Interactive Controls Bar -->
   <div class="cert-controls" data-rv="up">
     <div class="cert-filters" id="cert-filters">
+      <button type="button" class="cert-filter-btn active" data-filter="all" data-cursor>All Credentials <span style="opacity:0.75; font-size:10px;">(11)</span></button>
       <button type="button" class="cert-filter-btn active" data-filter="all" data-cursor>All Credentials <span style="opacity:0.75; font-size:10px;">(10)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="cloud" data-cursor>Cloud (AWS &amp; NPTEL) <span style="opacity:0.75; font-size:10px;">(3)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="systems" data-cursor>Systems &amp; Google <span style="opacity:0.75; font-size:10px;">(2)</span></button>
+      <button type="button" class="cert-filter-btn" data-filter="enterprise" data-cursor>Enterprise &amp; Oracle <span style="opacity:0.75; font-size:10px;">(4)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="enterprise" data-cursor>Enterprise &amp; Oracle <span style="opacity:0.75; font-size:10px;">(3)</span></button>
       <button type="button" class="cert-filter-btn" data-filter="analytics" data-cursor>Analytics &amp; Computing <span style="opacity:0.75; font-size:10px;">(2)</span></button>
     </div>
@@ -4706,7 +4837,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
         <span class="mask-line"><span class="vermilion-glow">useful together.</span></span>
       </h2>
       <p class="body-lg contact-hero-sub">
-        Whether you have an upcoming engineering role, a full-stack platform to architect, or want to discuss scalable backend architectures and AI pipelines — my sanctuary door is always open. Let’s collaborate and craft software that endures.
+        Whether you have an upcoming engineering role, a full-stack platform to architect, or want to discuss scalable backend architectures and AI pipelines — I am always open to connect. Let’s collaborate and craft software that endures.
       </p>
 
       <!-- Intent Pills -->
@@ -4761,8 +4892,11 @@ body.light-theme .theme-toggle .t-dark { display: none; }
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <span>Call Line</span>
           </a>
-          <a href="https://wa.me/917505579923?text=Hi%20Vishwajeet,%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn-primary" data-cursor>
-            <span>WhatsApp ↗</span>
+          <a href="https://wa.me/917505579923?text=Hi%20Vishwajeet%2C%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn-whatsapp" data-cursor aria-label="Send a Message on WhatsApp">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.69-1.41 1.32-1.95 1.4-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4.01.57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.32-.13.62.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.7-.17 1.39z"/>
+            </svg>
+            <span>Send a Message</span>
           </a>
         </div>
       </div>
@@ -4832,7 +4966,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
         <div class="contact-card-watermark">刻</div>
         <div class="contact-card-top">
           <div class="contact-card-eyebrow">
-            <span>Sanctuary Cadence · 06</span>
+            <span>Location &amp; Availability · 06</span>
             <span class="contact-card-badge">UTC+5:30</span>
           </div>
           <h3 class="contact-card-val">Bhopal, MP, India</h3>
@@ -4863,32 +4997,43 @@ body.light-theme .theme-toggle .t-dark { display: none; }
         <span class="jp" style="font-size:24px; color:rgba(223,231,224,0.18);">共創</span>
       </div>
 
-      <form id="contact-dispatch-form">
+      <form id="contact-dispatch-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="d0c42da1-8078-4bfe-b84d-cf2fde074ad6">
+        <input type="hidden" name="from_name" value="Portfolio Dispatch">
+        <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="contact-form-grid">
           <div class="contact-field">
             <label for="contact-form-name">Your Name / Organization</label>
-            <input type="text" id="contact-form-name" class="contact-input" placeholder="e.g. Alex Chen · Hiring Lead" required>
+            <input type="text" id="contact-form-name" name="name" class="contact-input" placeholder="e.g. Alex Chen · Hiring Lead" autocomplete="name" required>
           </div>
           <div class="contact-field">
             <label for="contact-form-email">Your Email Address</label>
-            <input type="email" id="contact-form-email" class="contact-input" placeholder="e.g. alex@company.com" required>
+            <input type="email" id="contact-form-email" name="email" class="contact-input" placeholder="e.g. alex@company.com" autocomplete="email" required>
           </div>
           <div class="contact-field contact-field-full">
             <label for="contact-form-subject">Topic / Subject Line</label>
-            <input type="text" id="contact-form-subject" class="contact-input" placeholder="e.g. Full-Time Software Engineering Opportunity" required>
+            <input type="text" id="contact-form-subject" name="subject" class="contact-input" placeholder="e.g. Full-Time Software Engineering Opportunity" required>
           </div>
           <div class="contact-field contact-field-full">
             <label for="contact-form-message">Message Details</label>
-            <textarea id="contact-form-message" class="contact-textarea" placeholder="Hello Vishwajeet, I came across your portfolio and would love to discuss..." required></textarea>
+            <textarea id="contact-form-message" name="message" class="contact-textarea" placeholder="Hello Vishwajeet, I came across your portfolio and would love to discuss..." required></textarea>
           </div>
         </div>
 
         <div class="contact-dispatch-actions">
-          <button type="submit" class="contact-submit-btn" data-cursor>
-            <span>Transmit Dispatch</span>
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-          <span class="contact-dispatch-note">⚡ Transmits directly to rawatvishwajeet784@gmail.com</span>
+          <div class="contact-dispatch-cta-group">
+            <button type="submit" class="contact-submit-btn" data-cursor>
+              <span>Transmit Dispatch</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="https://wa.me/917505579923?text=Hi%20Vishwajeet%2C%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" id="contact-whatsapp-btn" class="contact-whatsapp-btn" data-cursor aria-label="Send a Message on WhatsApp">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.69-1.41 1.32-1.95 1.4-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4.01.57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.32-.13.62.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.57.34.07.12.07.7-.17 1.39z"/>
+              </svg>
+              <span>Send a Message</span>
+            </a>
+          </div>
+          <span class="contact-dispatch-note" role="status" aria-live="polite">⚡ Transmits directly to rawatvishwajeet784@gmail.com</span>
         </div>
       </form>
     </div><!-- /.contact-dispatch-panel -->
@@ -4906,7 +5051,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
       <div class="contact-colophon-grid">
         <div class="colophon-brand">
           <img src="secret-pathways-assets/vr-logo-white-transparent.png" alt="VR Logo" width="52" height="52" style="object-fit:contain; width:52px; height:52px; display:block;">
-          <p>A digital portfolio and sanctuary showcase of <b>Vishwajeet Rawat</b> — Full Stack Developer &amp; Software Engineer. Engineered with clean architecture, high-performance WebGL systems, and deliberate wabi-sabi craft.</p>
+          <p>Personal developer portfolio of <b>Vishwajeet Rawat</b> — Full Stack Developer &amp; Software Engineer. Engineered with clean architecture, high-performance WebGL systems, and modern web craftsmanship.</p>
         </div>
         <div>
           <h4>Chapters</h4>
@@ -4931,6 +5076,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
           <h4>Direct Channels</h4>
           <ul>
             <li><a href="mailto:rawatvishwajeet784@gmail.com" data-cursor><span>Email Inbox</span></a></li>
+            <li><a href="https://wa.me/917505579923?text=Hi%20Vishwajeet%2C%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" data-cursor><span>WhatsApp · Send a Message</span></a></li>
             <li><a href="tel:+917505579923" data-cursor><span>Direct Call</span></a></li>
             <li><a href="https://www.linkedin.com/in/vishwajeet-rawat1/" target="_blank" rel="noopener noreferrer" data-cursor><span>LinkedIn</span></a></li>
             <li><a href="https://github.com/vishurawat1" target="_blank" rel="noopener noreferrer" data-cursor><span>GitHub</span></a></li>
@@ -4942,7 +5088,7 @@ body.light-theme .theme-toggle .t-dark { display: none; }
       <div class="contact-baseplate">
         <span>© 2026 Vishwajeet Rawat · All rights reserved</span>
         <span class="jp jp-seal">静けさは一つの技である</span>
-        <span>WebGL · Onest · Kyoto Sanctuary</span>
+        <span>Personal Developer Portfolio · Vishwajeet Rawat</span>
       </div>
     </div>
   </div>
@@ -10276,22 +10422,82 @@ else addEventListener('DOMContentLoaded', boot);
       });
     });
 
-    // 4. Quick Message Dispatcher -> Seamless Mailto Dispatch
+    // 4. Quick Message Dispatcher -> Web3Forms delivery (no mail client required)
     const dispatchForm = document.getElementById('contact-dispatch-form');
+    const whatsappDispatchBtn = document.getElementById('contact-whatsapp-btn');
+    if (whatsappDispatchBtn) {
+      whatsappDispatchBtn.addEventListener('click', function() {
+        const nameVal = (document.getElementById('contact-form-name')?.value || '').trim();
+        const subjectVal = (document.getElementById('contact-form-subject')?.value || '').trim();
+        const messageVal = (document.getElementById('contact-form-message')?.value || '').trim();
+        const parts = [];
+        if (nameVal) parts.push(`Hi Vishwajeet, I'm ${nameVal}.`);
+        else parts.push('Hi Vishwajeet, I saw your portfolio!');
+        if (subjectVal) parts.push(`Topic: ${subjectVal}`);
+        if (messageVal) parts.push(messageVal);
+        whatsappDispatchBtn.href = `https://wa.me/917505579923?text=${encodeURIComponent(parts.join('\n'))}`;
+      });
+    }
     if (dispatchForm) {
-      dispatchForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const name = (document.getElementById('contact-form-name') || {}).value || '';
-        const email = (document.getElementById('contact-form-email') || {}).value || '';
-        const subject = (document.getElementById('contact-form-subject') || {}).value || 'Inquiry via Portfolio';
-        const msg = (document.getElementById('contact-form-message') || {}).value || '';
+      const submitBtn = dispatchForm.querySelector('.contact-submit-btn');
+      const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
+      const noteEl = dispatchForm.querySelector('.contact-dispatch-note');
+      const defaultLabel = submitLabel ? submitLabel.textContent : 'Transmit Dispatch';
+      const defaultNote = noteEl ? noteEl.textContent : '';
+      let sending = false;
+      let resetTimer = null;
 
-        const fullSubject = encodeURIComponent(`[Portfolio Dispatch] ${subject}`);
-        const bodyContent = encodeURIComponent(
-          `Hi Vishwajeet,\n\n${msg}\n\n---\nSender: ${name}\nContact Email: ${email}\nTime: ${new Date().toISOString()}`
-        );
-        const mailtoUrl = `mailto:rawatvishwajeet784@gmail.com?subject=${fullSubject}&body=${bodyContent}`;
-        window.location.href = mailtoUrl;
+      function setNote(text, state) {
+        if (!noteEl) return;
+        noteEl.textContent = text;
+        noteEl.classList.remove('is-success', 'is-error');
+        if (state) noteEl.classList.add(state);
+      }
+
+      dispatchForm.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        if (sending) return;
+
+        const honeypot = dispatchForm.querySelector('input[name="botcheck"]');
+        if (honeypot && honeypot.checked) return; // silently drop bots
+
+        sending = true;
+        if (resetTimer) { clearTimeout(resetTimer); resetTimer = null; }
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.classList.remove('is-sent'); }
+        if (submitLabel) submitLabel.textContent = 'Transmitting…';
+        setNote('Sending your dispatch…', null);
+
+        try {
+          const response = await fetch(dispatchForm.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(dispatchForm)))
+          });
+          const result = await response.json();
+
+          if (!response.ok || !result.success) {
+            throw new Error(result.message || 'Dispatch failed');
+          }
+
+          dispatchForm.reset();
+          document.querySelectorAll('.contact-intent-pill.active').forEach(function(pill) {
+            pill.classList.remove('active');
+          });
+          if (submitBtn) submitBtn.classList.add('is-sent');
+          if (submitLabel) submitLabel.textContent = 'Dispatch Received';
+          setNote('✓ Message delivered to my inbox. Expect a reply at the email you provided.', 'is-success');
+        } catch (err) {
+          if (submitLabel) submitLabel.textContent = 'Retry Dispatch';
+          setNote('✕ Transmission failed. Please retry, or email rawatvishwajeet784@gmail.com directly.', 'is-error');
+        } finally {
+          sending = false;
+          if (submitBtn) submitBtn.disabled = false;
+          resetTimer = setTimeout(function() {
+            if (submitLabel) submitLabel.textContent = defaultLabel;
+            if (submitBtn) submitBtn.classList.remove('is-sent');
+            if (noteEl && noteEl.classList.contains('is-success')) setNote(defaultNote, null);
+          }, 8000);
+        }
       });
     }
 

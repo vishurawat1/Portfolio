@@ -1,0 +1,25 @@
+# Vishwajeet Rawat — Personal Developer Portfolio
+
+> Canonical website: https://www.rawwat.com/
+> Type: Personal Developer Portfolio (not a SaaS product or documentation site)
+
+## Summary
+This is the personal developer portfolio of **Vishwajeet Rawat**, a Full Stack Developer and Software Engineer Intern at Doddapaneni Group (DDPI Groups), pursuing a B.Tech in Computer Science and Engineering at VIT Bhopal University.
+
+## Featured Projects
+- **AI Resume Analyzer** (https://vr-resume-analysis.vercel.app/): Next.js, TypeScript, Gemini, Groq, and Zod ATS platform with 95% parsing accuracy across 100+ resumes and multi-model fallback.
+- **Wedding Budget Platform** (https://vr-budget-calculator.vercel.app/): React, Node.js, Express, MongoDB, and Clerk deterministic pricing engine supporting 15+ configurations.
+- **Modern URL Shortener** (https://github.com/vishurawat1): React, Node.js, Express, MongoDB, and Recharts microservice with NanoID redirection and QR generation.
+
+## Experience & Education
+- **Software Engineer Intern — Doddapaneni Group (DDPI Groups)** (Jul 2026 – Present): Full-stack web platform engineering with Next.js, React, Node.js, Express, MongoDB, AWS EC2/VPC, and Vercel.
+- **Software Engineer Intern — Ambiguity Labs** (Jun 2026 – Jul 2026): Programmatic data labeling workflows using Snorkel AI and automated Docker test suites.
+- **Technical Lead & Core Technical Member — Health-o-Tech Club, VIT Bhopal** (2023 – Present): Led a 10-member technical team supporting 500+ active users and reviewed 30+ pull requests.
+- **B.Tech in Computer Science and Engineering — VIT Bhopal University** (2023 – 2027).
+
+## Contact
+- Website: https://www.rawwat.com/
+- Email: rawatvishwajeet784@gmail.com
+- Phone / WhatsApp: +91-7505579923 (https://wa.me/917505579923)
+- GitHub: https://github.com/vishurawat1
+- LinkedIn: https://www.linkedin.com/in/vishwajeet-rawat1/
